@@ -1,0 +1,6 @@
+{
+  "name": "AI Data Auditor",
+  "description": "Local-first encrypted privacy vault to track, audit, manage permissions for, and remember AI apps and websites using native Web Crypto API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
